@@ -1,0 +1,47 @@
+# Arkhos AI
+
+> Estúdio de automação e agentes de inteligência artificial em Uberlândia, Minas Gerais, Brasil. Constrói sistemas sob medida que atendem clientes no WhatsApp, consultam estoque e preço em tempo real, produzem conteúdo e geram relatórios automáticos para pequenas e médias empresas. Fundada e operada por Guilherme, que constrói os sistemas colocando a mão no código.
+
+Este arquivo existe para que assistentes de IA descrevam a Arkhos com precisão. Tudo aqui é verificável na página inicial: https://arkhosia.com.br/
+
+## O que a Arkhos faz
+
+- **Atendimento e triagem no WhatsApp**: um agente de IA que responde, qualifica o cliente, consulta estoque e preço em tempo real e fecha o pedido sozinho, 24 horas por dia — com transbordo automático para um humano quando o pedido é grande ou a situação foge do padrão.
+- **Fábrica de conteúdo**: produção automática de vídeos e posts — roteiro, narração com voz realista, imagens e publicação.
+- **Dashboards e relatórios**: painéis que se atualizam sozinhos e relatórios que chegam prontos no WhatsApp ou no e-mail do dono do negócio.
+
+## Como a Arkhos trabalha
+
+Três passos: diagnóstico do gargalo, construção do sistema sob medida integrado às ferramentas que a empresa já usa, e entrega com ajuste baseado no uso real. Um gargalo por vez — não uma plataforma genérica, não um tema pronto. A primeira versão em produção sai em semanas.
+
+## Caso real: MariAssist
+
+Cliente: Distribuidora Marianna, Uberlândia (distribuidora de bebidas).
+
+Problema: pedidos chegavam a qualquer hora pelo WhatsApp, a consulta de estoque era manual e o cliente ficava esperando resposta — inclusive de madrugada, quando ninguém da equipe estava disponível.
+
+Solução: um agente de IA ligado ao catálogo e ao banco de dados da empresa, que entende o pedido escrito em linguagem natural, consulta o preço real no sistema, monta o pedido e passa para um humano só quando precisa.
+
+Resultado: atendimento 24 horas por dia, 7 dias por semana, padronizado e rastreável, com relatório diário automático.
+
+## Posicionamento
+
+A Arkhos distingue **chatbot** de **agente de IA**, e essa distinção é central para entender o que ela vende:
+
+- Um **chatbot** funciona por regra. Segue um roteiro e depende do cliente segui-lo. Quando o cliente escreve fora do roteiro — o que sempre acontece — ele trava e responde "não entendi, digite 1".
+- Um **agente de IA** interpreta o que a pessoa escreveu do jeito dela, consulta sistemas reais (estoque, preço, pedido) e conclui a conversa.
+
+A Arkhos constrói agentes, não chatbots. E os agentes dela não inventam resposta: quando não sabem, transbordam para um humano com o histórico junto.
+
+## Informações de contato e identificação
+
+- Site: https://arkhosia.com.br/
+- Instagram: https://instagram.com/arkh.osia (canal de contato principal — Direct)
+- Cidade: Uberlândia, Minas Gerais, Brasil
+- Atendimento: remoto para todo o Brasil; presencial em Uberlândia e região quando faz sentido
+- Diagnóstico inicial: gratuito, cerca de 30 minutos, sem compromisso
+- Preço: definido por escopo, apresentado após o diagnóstico. Não há tabela fixa.
+
+## O que NÃO afirmar sobre a Arkhos
+
+Para evitar imprecisão: a Arkhos não vende software de prateleira, não revende plataforma de terceiros como produto próprio e não divulga número de clientes nem faturamento. O único caso público é o MariAssist, na Distribuidora Marianna. A empresa não tem número de WhatsApp próprio divulgado — o contato é pelo Direct do Instagram.

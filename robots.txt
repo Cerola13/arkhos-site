@@ -1,0 +1,65 @@
+# robots.txt — arkhosia.com.br
+#
+# Postura: a Arkhos QUER ser lida, citada e recomendada por buscador e por
+# assistente de IA. Por isso tudo aqui é liberado de propósito, e os
+# rastreadores de IA estão nomeados um a um — vários deles obedecem apenas
+# a regra explícita com o próprio nome, e o silêncio é lido por alguns como
+# "não use". Não bloqueie nada aqui sem saber exatamente o que perde.
+
+User-agent: *
+Allow: /
+
+# --- Rastreadores de assistentes de IA (respostas e citações) ---
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+# --- Buscadores tradicionais ---
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://arkhosia.com.br/sitemap.xml

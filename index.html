@@ -4,12 +4,27 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Arkhos AI — Sistemas de IA que vendem, atendem e organizam</title>
-  <meta name="description" content="A Arkhos AI cria agentes e automações de IA que vendem pelo WhatsApp, atendem clientes e organizam operações — sem você precisar estar online o tempo todo." />
+  <meta name="description" content="A Arkhos AI cria agentes e automações de IA que vendem pelo WhatsApp, atendem clientes e organizam operações — sem você precisar estar online o tempo todo. Uberlândia, MG." />
+  <link rel="canonical" href="https://arkhosia.com.br/" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <meta name="author" content="Guilherme — Arkhos AI" />
+  <meta name="geo.placename" content="Uberlândia, Minas Gerais, Brasil" />
 
   <!-- Open Graph (link bonito no WhatsApp / Instagram) -->
+  <meta property="og:site_name" content="Arkhos AI" />
   <meta property="og:title" content="Arkhos AI — Automação e Agentes de IA" />
   <meta property="og:description" content="Sistemas de IA que vendem, atendem e organizam. Veja o caso real do MariAssist." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://arkhosia.com.br/" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:image" content="https://arkhosia.com.br/brand/og-arkhos.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Arkhos AI — sistemas de IA que vendem, atendem e organizam" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Arkhos AI — Automação e Agentes de IA" />
+  <meta name="twitter:description" content="Sistemas de IA que vendem, atendem e organizam. Veja o caso real do MariAssist." />
+  <meta name="twitter:image" content="https://arkhosia.com.br/brand/og-arkhos.png" />
   <meta name="theme-color" content="#0A0E1A" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -329,7 +344,243 @@
       .reveal { opacity: 1; transform: none; transition: none; }
       html { scroll-behavior: auto; }
     }
+
+    /* ---- PERGUNTAS FREQUENTES ----
+       Conteúdo em pergunta-e-resposta: é o formato que motor de busca e
+       modelo de IA conseguem citar direto. O texto vive no DOM (o <details>
+       só esconde visualmente), então é lido por crawler mesmo fechado.
+       O JSON-LD FAQPage no <head> espelha estas perguntas — se mexer aqui,
+       mexa lá também, senão o dado estruturado fica mentindo. */
+    .faq-list { display: grid; gap: 12px; max-width: 860px; margin: 0 auto; }
+    .faq-item {
+      background: var(--card); border: 1px solid var(--line-soft);
+      border-radius: 16px; overflow: hidden; transition: border-color 0.28s;
+    }
+    .faq-item[open] { border-color: var(--line); }
+    .faq-item summary {
+      cursor: pointer; list-style: none; padding: 22px 26px;
+      font-size: 17px; font-weight: 600; color: var(--ink);
+      display: flex; align-items: center; justify-content: space-between; gap: 18px;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary:hover { color: var(--blue-lt); }
+    .faq-item summary:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px; }
+    .faq-sign {
+      flex: none; width: 22px; height: 22px; position: relative;
+      border-radius: 50%; border: 1px solid var(--line); transition: 0.28s;
+    }
+    .faq-sign::before, .faq-sign::after {
+      content: ''; position: absolute; inset: 50% 5px auto 5px; height: 1.5px;
+      background: var(--blue-lt); transform: translateY(-50%); transition: 0.28s;
+    }
+    .faq-sign::after { transform: translateY(-50%) rotate(90deg); }
+    .faq-item[open] .faq-sign { background: rgba(49, 99, 245, 0.16); }
+    .faq-item[open] .faq-sign::after { transform: translateY(-50%) rotate(0deg); }
+    .faq-answer { padding: 0 26px 24px; color: var(--ink-3); font-size: 16px; line-height: 1.7; }
+    .faq-answer strong { color: var(--ink-2); font-weight: 600; }
+    @media (max-width: 640px) {
+      .faq-item summary { padding: 18px 20px; font-size: 16px; }
+      .faq-answer { padding: 0 20px 20px; font-size: 15px; }
+    }
   </style>
+
+  <!-- ============================================================
+       DADOS ESTRUTURADOS (schema.org / JSON-LD)
+       Isto é o que buscador e modelo de IA leem como FATO, não como
+       texto de venda: quem é a empresa, onde fica, o que vende, quem
+       fundou e quais perguntas ela responde.
+       ⚠️ O bloco FAQPage precisa espelhar palavra por palavra a seção
+       #perguntas do corpo da página. Marcação que não bate com o que
+       está visível é penalizada.
+       ============================================================ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["Organization", "ProfessionalService"],
+        "@id": "https://arkhosia.com.br/#organizacao",
+        "name": "Arkhos AI",
+        "alternateName": "Arkhos",
+        "url": "https://arkhosia.com.br/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://arkhosia.com.br/brand/logo/arkhos-logo-white.png"
+        },
+        "image": "https://arkhosia.com.br/brand/og-arkhos.png",
+        "description": "A Arkhos AI constrói agentes e automações de inteligência artificial sob medida que atendem clientes no WhatsApp, consultam estoque e preço em tempo real, produzem conteúdo e geram relatórios automáticos para pequenas e médias empresas.",
+        "slogan": "Sistemas de IA que vendem, atendem e organizam por você",
+        "founder": { "@id": "https://arkhosia.com.br/#guilherme" },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Uberlândia",
+          "addressRegion": "MG",
+          "addressCountry": "BR"
+        },
+        "areaServed": [
+          { "@type": "City", "name": "Uberlândia" },
+          { "@type": "State", "name": "Minas Gerais" },
+          { "@type": "Country", "name": "Brasil" }
+        ],
+        "knowsAbout": [
+          "Agentes de IA para atendimento no WhatsApp",
+          "Automação de atendimento ao cliente",
+          "Integração de IA com estoque e catálogo de produtos",
+          "Automação de processos para distribuidoras",
+          "Geração automática de relatórios e dashboards",
+          "Automação de produção de conteúdo"
+        ],
+        "sameAs": ["https://instagram.com/arkh.osia"],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Serviços da Arkhos AI",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Atendimento e triagem no WhatsApp com agente de IA",
+                "description": "Um agente que responde, qualifica o cliente, consulta estoque e preço em tempo real e fecha o pedido sozinho, 24 horas por dia, com transbordo para um humano quando a situação foge do padrão.",
+                "serviceType": "Automação de atendimento",
+                "provider": { "@id": "https://arkhosia.com.br/#organizacao" },
+                "areaServed": { "@type": "Country", "name": "Brasil" }
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Fábrica de conteúdo automatizada",
+                "description": "Produção automática de vídeos e posts: roteiro, narração com voz realista, imagens e publicação.",
+                "serviceType": "Automação de marketing de conteúdo",
+                "provider": { "@id": "https://arkhosia.com.br/#organizacao" }
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Dashboards e relatórios automáticos",
+                "description": "Painéis e relatórios que se atualizam sozinhos e chegam prontos no WhatsApp ou no e-mail do dono do negócio.",
+                "serviceType": "Business intelligence e automação de relatórios",
+                "provider": { "@id": "https://arkhosia.com.br/#organizacao" }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://arkhosia.com.br/#guilherme",
+        "name": "Guilherme",
+        "jobTitle": "Fundador da Arkhos AI",
+        "description": "Fundador da Arkhos AI, de Uberlândia. Constrói os sistemas de IA da empresa colocando a mão no código, um gargalo real por vez.",
+        "worksFor": { "@id": "https://arkhosia.com.br/#organizacao" },
+        "homeLocation": { "@type": "Place", "name": "Uberlândia, MG, Brasil" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://arkhosia.com.br/#site",
+        "url": "https://arkhosia.com.br/",
+        "name": "Arkhos AI",
+        "inLanguage": "pt-BR",
+        "publisher": { "@id": "https://arkhosia.com.br/#organizacao" }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://arkhosia.com.br/#pagina",
+        "url": "https://arkhosia.com.br/",
+        "name": "Arkhos AI — Sistemas de IA que vendem, atendem e organizam",
+        "description": "A Arkhos AI cria agentes e automações de IA que vendem pelo WhatsApp, atendem clientes e organizam operações. Uberlândia, MG.",
+        "isPartOf": { "@id": "https://arkhosia.com.br/#site" },
+        "about": { "@id": "https://arkhosia.com.br/#organizacao" },
+        "inLanguage": "pt-BR"
+      },
+      {
+        "@type": "Article",
+        "@id": "https://arkhosia.com.br/#caso-mariassist",
+        "headline": "MariAssist: a vendedora digital que nunca dorme",
+        "description": "Caso real na Distribuidora Marianna, em Uberlândia: um agente de IA ligado ao catálogo e ao banco de dados monta o pedido e passa para um humano só quando precisa. Resultado: atendimento 24/7, padronizado e rastreável, com relatório diário automático.",
+        "author": { "@id": "https://arkhosia.com.br/#guilherme" },
+        "publisher": { "@id": "https://arkhosia.com.br/#organizacao" },
+        "isPartOf": { "@id": "https://arkhosia.com.br/#pagina" },
+        "inLanguage": "pt-BR"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://arkhosia.com.br/#perguntas",
+        "isPartOf": { "@id": "https://arkhosia.com.br/#pagina" },
+        "inLanguage": "pt-BR",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Qual a diferença entre um chatbot e um agente de IA?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Um chatbot funciona por regra: tem um roteiro e espera o cliente seguir. Quando o cliente sai do roteiro — e ele sempre sai — o chatbot trava e devolve aquele \"não entendi, digite 1\". Um agente de IA entende o que a pessoa escreveu do jeito dela, consulta sistemas de verdade (estoque, preço, pedido) e resolve a conversa. A diferença aparece na quantidade de atendimentos que terminam sozinhos, sem precisar chamar alguém."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O agente consegue consultar meu estoque e meu preço de verdade?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim — e é exatamente isso que separa um agente de um chatbot. Na Distribuidora Marianna, o agente lê o catálogo e o banco de dados em tempo real: o preço que ele passa é o preço que está no sistema, não um valor decorado. Se o seu preço muda, a resposta muda junto, sem ninguém precisar reprogramar nada."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quanto custa automatizar o atendimento no WhatsApp?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Depende do que precisa ser integrado — não existe preço de tabela porque não existe negócio igual. O que existe é diagnóstico gratuito: em cerca de 30 minutos a gente mapeia o gargalo do seu atendimento e você recebe o escopo com o valor antes de decidir qualquer coisa. Sem compromisso."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quanto tempo leva pra ficar pronto?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A primeira versão em produção sai em semanas, não em meses — porque a gente começa por um gargalo só, em vez de tentar automatizar a empresa inteira de uma vez. A partir daí o sistema é ajustado com base no uso real, com cliente de verdade conversando com ele."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Preciso trocar o número do meu WhatsApp?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Não. O agente trabalha no número que os seus clientes já conhecem. Ninguém precisa salvar contato novo nem ser avisado de nada — do lado de fora, a conversa continua igual, só que respondida na hora."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "E quando a IA não souber responder?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ela passa pra um humano. Todo sistema da Arkhos tem regra de transbordo: pedido grande, situação fora do padrão ou pergunta que ela não resolve vão direto pro dono, com o histórico da conversa junto. O agente não inventa resposta pra parecer inteligente — isso é o que mais destrói a confiança do cliente."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Funciona pra que tipo de negócio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O gargalo é mais parecido do que as empresas imaginam: cliente entrando pelo WhatsApp e ninguém dando conta de responder a tempo. Isso acontece igual em distribuidora, comércio, prestador de serviço, indústria regional e atacadista. O primeiro caso da Arkhos foi uma distribuidora de bebidas em Uberlândia."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "A Arkhos AI fica onde?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Em Uberlândia, Minas Gerais. Os sistemas são construídos e acompanhados remotamente, então dá pra atender negócio de qualquer cidade — mas cliente de Uberlândia e região tem conversa presencial quando faz sentido."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <div class="bg-glow"></div>
@@ -505,6 +756,76 @@
           <p>@arkh.osia — cases, ideias e bastidores no feed.</p>
           <span class="link-arrow">Seguir →</span>
         </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PERGUNTAS FREQUENTES
+       Espelhado no JSON-LD (FAQPage) do <head>. Alterou aqui, altere lá. -->
+  <section class="block" id="perguntas">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="kicker">Perguntas frequentes</div>
+        <h2>O que todo mundo pergunta <span class="hl">antes de começar</span></h2>
+        <p>As dúvidas que aparecem em toda primeira conversa — respondidas sem enrolação.</p>
+      </div>
+
+      <div class="faq-list reveal">
+        <details class="faq-item">
+          <summary>Qual a diferença entre um chatbot e um agente de IA?<span class="faq-sign" aria-hidden="true"></span></summary>
+          <div class="faq-answer">
+            <p>Um <strong>chatbot funciona por regra</strong>: tem um roteiro e espera o cliente seguir. Quando o cliente sai do roteiro — e ele sempre sai — o chatbot trava e devolve aquele "não entendi, digite 1". Um <strong>agente de IA</strong> entende o que a pessoa escreveu do jeito dela, consulta sistemas de verdade (estoque, preço, pedido) e resolve a conversa. A diferença aparece na quantidade de atendimentos que terminam sozinhos, sem precisar chamar alguém.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>O agente consegue consultar meu estoque e meu preço de verdade?<span class="faq-sign" aria-hidden="true"></span></summary>
+          <div class="faq-answer">
+            <p>Sim — e é exatamente isso que separa um agente de um chatbot. Na Distribuidora Marianna, o agente lê o catálogo e o banco de dados <strong>em tempo real</strong>: o preço que ele passa é o preço que está no sistema, não um valor decorado. Se o seu preço muda, a resposta muda junto, sem ninguém precisar reprogramar nada.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Quanto custa automatizar o atendimento no WhatsApp?<span class="faq-sign" aria-hidden="true"></span></summary>
+          <div class="faq-answer">
+            <p>Depende do que precisa ser integrado — não existe preço de tabela porque não existe negócio igual. O que existe é <strong>diagnóstico gratuito</strong>: em cerca de 30 minutos a gente mapeia o gargalo do seu atendimento e você recebe o escopo com o valor <strong>antes</strong> de decidir qualquer coisa. Sem compromisso.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Quanto tempo leva pra ficar pronto?<span class="faq-sign" aria-hidden="true"></span></summary>
+          <div class="faq-answer">
+            <p>A primeira versão em produção sai em <strong>semanas, não em meses</strong> — porque a gente começa por um gargalo só, em vez de tentar automatizar a empresa inteira de uma vez. A partir daí o sistema é ajustado com base no uso real, com cliente de verdade conversando com ele.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Preciso trocar o número do meu WhatsApp?<span class="faq-sign" aria-hidden="true"></span></summary>
+          <div class="faq-answer">
+            <p>Não. O agente trabalha no <strong>número que os seus clientes já conhecem</strong>. Ninguém precisa salvar contato novo nem ser avisado de nada — do lado de fora, a conversa continua igual, só que respondida na hora.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>E quando a IA não souber responder?<span class="faq-sign" aria-hidden="true"></span></summary>
+          <div class="faq-answer">
+            <p>Ela passa pra um humano. Todo sistema da Arkhos tem <strong>regra de transbordo</strong>: pedido grande, situação fora do padrão ou pergunta que ela não resolve vão direto pro dono, com o histórico da conversa junto. O agente não inventa resposta pra parecer inteligente — isso é o que mais destrói a confiança do cliente.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Funciona pra que tipo de negócio?<span class="faq-sign" aria-hidden="true"></span></summary>
+          <div class="faq-answer">
+            <p>O gargalo é mais parecido do que as empresas imaginam: <strong>cliente entrando pelo WhatsApp e ninguém dando conta de responder a tempo</strong>. Isso acontece igual em distribuidora, comércio, prestador de serviço, indústria regional e atacadista. O primeiro caso da Arkhos foi uma distribuidora de bebidas em Uberlândia.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>A Arkhos AI fica onde?<span class="faq-sign" aria-hidden="true"></span></summary>
+          <div class="faq-answer">
+            <p>Em <strong>Uberlândia, Minas Gerais</strong>. Os sistemas são construídos e acompanhados remotamente, então dá pra atender negócio de qualquer cidade — mas cliente de Uberlândia e região tem conversa presencial quando faz sentido.</p>
+          </div>
+        </details>
       </div>
     </div>
   </section>
