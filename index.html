@@ -25,6 +25,9 @@
   <meta name="twitter:title" content="Arkhos AI — Automação e Agentes de IA" />
   <meta name="twitter:description" content="Sistemas de IA que vendem, atendem e organizam. Veja o caso real do MariAssist." />
   <meta name="twitter:image" content="https://arkhosia.com.br/brand/og-arkhos.png" />
+  <link rel="icon" href="favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" href="favicon-192.png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <meta name="theme-color" content="#0A0E1A" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -382,7 +385,76 @@
       .faq-item summary { padding: 18px 20px; font-size: 16px; }
       .faq-answer { padding: 0 20px 20px; font-size: 15px; }
     }
-  </style>
+  
+.card.card-tela{padding:0 0 28px;overflow:hidden}
+.card-tela h3,.card-tela p{padding:0 26px}
+.tela-nota{text-align:center;margin-top:20px;font-size:13px;color:var(--ink-3)}
+.tela{container-type:inline-size;aspect-ratio:346/260;margin-bottom:24px;border-bottom:1px solid var(--line-soft);overflow:hidden}
+.tela *{box-sizing:border-box}
+.tq{--u:calc(100cqw/346);position:relative;width:100%;height:100%;overflow:hidden;color:#fff;line-height:1.35;font-size:calc(var(--u)*12);background:radial-gradient(calc(var(--u)*260) calc(var(--u)*190) at 50% 0,#1b3179,#0f1735 60%,#0c1226)}
+.tq .p{position:absolute;background:#121a2e;border:1px solid rgba(120,155,246,.24);border-radius:calc(var(--u)*14);box-shadow:0 calc(var(--u)*14) calc(var(--u)*30) rgba(0,0,0,.4)}
+.tq small{font-size:calc(var(--u)*10.5);color:#a9b6ca;display:block;font-weight:400}
+.tq svg{display:block;flex:none}
+.tq .av{width:calc(var(--u)*28);height:calc(var(--u)*28);border-radius:50%;background:#3163F5;display:grid;place-items:center;font-size:calc(var(--u)*12);font-weight:800;flex:none}
+
+.tq .zap{left:calc(var(--u)*24);right:calc(var(--u)*24);top:calc(var(--u)*16);bottom:calc(var(--u)*-1);border-radius:calc(var(--u)*14) calc(var(--u)*14) 0 0;background:#0b141a;overflow:hidden;display:flex;flex-direction:column}
+.zap .top{display:flex;align-items:center;gap:calc(var(--u)*9);padding:calc(var(--u)*7) calc(var(--u)*12);background:#1f2c34;font-size:calc(var(--u)*12.5);font-weight:600;line-height:1.25}
+.zap .st{position:relative;height:calc(var(--u)*13);width:calc(var(--u)*90)}.zap .st small{position:absolute;inset:0}
+.zap .dig{color:#48D17D}
+.zap .msgs{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:flex-end;padding:0 calc(var(--u)*10) calc(var(--u)*7);overflow:hidden}
+.zap .m{display:grid;grid-template-rows:1fr}
+.zap .m>div{min-height:0;overflow:hidden;display:flex}
+.zap .b{position:relative;margin-top:calc(var(--u)*6);padding:calc(var(--u)*5) calc(var(--u)*9);border-radius:calc(var(--u)*9);background:#1f2c34;max-width:84%}
+.zap .eu>div{justify-content:flex-end}.zap .eu .b{background:#005c4b;border-top-right-radius:calc(var(--u)*2)}
+.zap .ag .b{border-top-left-radius:calc(var(--u)*2)}
+.zap .h{font-size:calc(var(--u)*9.5);color:#b3c0c8;margin-left:calc(var(--u)*8);white-space:nowrap;float:right;margin-top:calc(var(--u)*3)}
+.zap .h i{font-style:normal;color:#b3c0c8;transition:color .3s;letter-spacing:-.25em;margin:0 .25em 0 .2em}
+.zap .h i.v,.tela:not(.anim) .zap .h i{color:#53bdeb}
+.zap .ped{width:calc(var(--u)*200);border:1px solid rgba(72,209,125,.55);background:#10291f;padding:calc(var(--u)*7) calc(var(--u)*10)}
+.zap .ok{display:flex;align-items:center;gap:calc(var(--u)*6);color:#48D17D;font-size:calc(var(--u)*13);font-weight:800}
+.zap .item{display:flex;justify-content:space-between;margin-top:calc(var(--u)*3)}
+.zap .pts{display:flex;gap:calc(var(--u)*4);padding:calc(var(--u)*9) calc(var(--u)*11)}
+.zap .pts i{width:calc(var(--u)*6);height:calc(var(--u)*6);border-radius:50%;background:#a9b6ca;animation:pts 1s infinite}
+.zap .pts i:nth-child(2){animation-delay:.15s}.zap .pts i:nth-child(3){animation-delay:.3s}
+@keyframes pts{0%,60%,100%{transform:none;opacity:.5}30%{transform:translateY(calc(var(--u)*-3));opacity:1}}
+.zap .ent{display:flex;align-items:center;gap:calc(var(--u)*7);padding:calc(var(--u)*6) calc(var(--u)*10) calc(var(--u)*8)}
+.zap .ent span{flex:1;background:#1f2c34;border-radius:calc(var(--u)*20);padding:calc(var(--u)*5) calc(var(--u)*12);font-size:calc(var(--u)*11);color:#a9b6ca}
+.zap .ent b{width:calc(var(--u)*26);height:calc(var(--u)*26);border-radius:50%;background:#00a884;display:grid;place-items:center}
+.tela:not(.anim) .so-anim{display:none}
+.anim .m{transition:grid-template-rows .3s ease,opacity .25s ease,transform .3s ease}
+.anim .m:not(.v){grid-template-rows:0fr;opacity:0;transform:translateY(calc(var(--u)*8))}
+.anim .pt:not(.v){grid-template-rows:0fr;transition:none}
+.anim .st small{transition:opacity .2s}.anim .st small:not(.v){opacity:0}
+
+.tq .rot{left:calc(var(--u)*20);top:calc(var(--u)*50);width:calc(var(--u)*112);height:calc(var(--u)*160);padding:calc(var(--u)*13) calc(var(--u)*12);font-weight:600}
+.tq .l{height:calc(var(--u)*5);border-radius:calc(var(--u)*3);background:#34425f;margin-top:calc(var(--u)*9);transform-origin:left}
+.tq .l.az{background:#3163F5}
+.anim .l{transition:transform .35s ease-out}.anim .l:not(.v){transform:scaleX(0)}
+.tq .fio{position:absolute;left:calc(var(--u)*132);top:0;width:calc(var(--u)*42);height:calc(var(--u)*260)}
+.anim .fio{transition:clip-path .5s}.anim .fio:not(.v){clip-path:inset(0 100% 0 0)}
+.tq .vid{left:calc(var(--u)*172);top:calc(var(--u)*24);width:calc(var(--u)*76);height:calc(var(--u)*135);background:linear-gradient(160deg,#3163F5,#14235a);display:grid;place-items:center}
+.tq .post{left:calc(var(--u)*258);top:calc(var(--u)*24);width:calc(var(--u)*70);height:calc(var(--u)*70);background:linear-gradient(135deg,#789BF6,#3163F5);padding:calc(var(--u)*10) calc(var(--u)*9);line-height:1.1;font-weight:800}
+.tq .car{width:calc(var(--u)*54);height:calc(var(--u)*56);border-radius:calc(var(--u)*10);top:calc(var(--u)*103)}
+.tq .lab{position:absolute;color:#C9D4E5;font-size:calc(var(--u)*10.5);font-weight:600;top:calc(var(--u)*164);text-align:center}
+.tq .pub{left:calc(var(--u)*172);top:calc(var(--u)*186);width:calc(var(--u)*156);padding:calc(var(--u)*9) calc(var(--u)*11);font-weight:600;display:flex;gap:calc(var(--u)*8);align-items:center;color:#48D17D}
+.anim .pop{transition:opacity .3s,transform .4s cubic-bezier(.2,1.4,.4,1)}.anim .pop:not(.v){opacity:0;transform:scale(.8)}
+
+.tq .dash{left:calc(var(--u)*20);right:calc(var(--u)*20);top:calc(var(--u)*16);height:calc(var(--u)*178);padding:calc(var(--u)*13) calc(var(--u)*15)}
+.tq .k{display:flex;gap:calc(var(--u)*26)}.tq .k b{font-size:calc(var(--u)*19);font-weight:800;display:block;line-height:1.25;font-variant-numeric:tabular-nums}
+.tq .k div:first-child{width:calc(var(--u)*86)}
+.tq .up{color:#48D17D;font-size:calc(var(--u)*11);font-weight:600;margin-left:auto;padding-top:calc(var(--u)*3)}
+.tq .bars{position:absolute;left:calc(var(--u)*15);right:calc(var(--u)*15);bottom:calc(var(--u)*20);height:calc(var(--u)*84);display:flex;gap:calc(var(--u)*10);align-items:flex-end}
+.tq .bars div{flex:1;text-align:center;font-size:calc(var(--u)*10);color:#a9b6ca}
+.tq .bars i{display:block;border-radius:calc(var(--u)*5) calc(var(--u)*5) calc(var(--u)*2) calc(var(--u)*2);background:#2c4384;margin-bottom:calc(var(--u)*4);transform-origin:bottom}
+.tq .bars .hj{color:#fff}.tq .bars .hj i{background:#3163F5}
+.anim .bars i{transition:transform .6s cubic-bezier(.2,.8,.2,1)}.anim .bars i:not(.v){transform:scaleY(.04)}
+.tq .not{left:calc(var(--u)*44);right:calc(var(--u)*10);top:calc(var(--u)*184);padding:calc(var(--u)*10) calc(var(--u)*13);display:flex;gap:calc(var(--u)*10);align-items:center;background:#1b2743}
+.tq .not b{font-size:calc(var(--u)*12.5);font-weight:600}.tq .not .av{background:#48D17D}
+.anim .not{transition:opacity .35s,transform .45s cubic-bezier(.2,1.2,.4,1)}.anim .not:not(.v){opacity:0;transform:translateY(calc(var(--u)*40))}
+
+.about-avatar{width:180px;height:180px}
+@media (max-width:820px){.about-avatar{width:150px;height:150px}}
+</style>
 
   <!-- ============================================================
        DADOS ESTRUTURADOS (schema.org / JSON-LD)
@@ -440,7 +512,7 @@
               "itemOffered": {
                 "@type": "Service",
                 "name": "Atendimento e triagem no WhatsApp com agente de IA",
-                "description": "Um agente que responde, qualifica o cliente, consulta estoque e preço em tempo real e fecha o pedido sozinho, 24 horas por dia, com transbordo para um humano quando a situação foge do padrão.",
+                "description": "Um agente que responde, qualifica o cliente, consulta estoque e preço em tempo real e encaminha o pedido para a equipe, 24 horas por dia, com transbordo para um humano quando a situação foge do padrão.",
                 "serviceType": "Automação de atendimento",
                 "provider": { "@id": "https://arkhosia.com.br/#organizacao" },
                 "areaServed": { "@type": "Country", "name": "Brasil" }
@@ -500,7 +572,7 @@
         "@type": "Article",
         "@id": "https://arkhosia.com.br/#caso-mariassist",
         "headline": "MariAssist: a vendedora digital que nunca dorme",
-        "description": "Caso real na Distribuidora Marianna, em Uberlândia: um agente de IA ligado ao catálogo e ao banco de dados monta o pedido e passa para um humano só quando precisa. Resultado: atendimento 24/7, padronizado e rastreável, com relatório diário automático.",
+        "description": "Caso real na Distribuidora Marianna, em Uberlândia: um agente de IA ligado ao catálogo e ao banco de dados informa preço, horário e pagamento e encaminha o cliente para a equipe quando precisa. Resultado: atendimento 24/7, padronizado e rastreável, com relatório diário automático.",
         "author": { "@id": "https://arkhosia.com.br/#guilherme" },
         "publisher": { "@id": "https://arkhosia.com.br/#organizacao" },
         "isPartOf": { "@id": "https://arkhosia.com.br/#pagina" },
@@ -618,28 +690,29 @@
         <p>Automações que ficam rodando na sua operação: atendem, produzem e organizam sozinhas, e a gente acompanha para elas só melhorarem com o tempo.</p>
       </div>
       <div class="cards">
-        <div class="card reveal">
-          <div class="ico">
-            <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.1A8.4 8.4 0 0 1 4 11.5a8.5 8.5 0 0 1 17 0z"/></svg>
-          </div>
-          <h3>Atendimento e triagem no WhatsApp</h3>
-          <p>Um agente que responde, qualifica o cliente, consulta estoque e preço em tempo real e fecha o pedido sozinho — 24 horas por dia, sem perder ninguém fora do horário.</p>
-        </div>
-        <div class="card reveal">
-          <div class="ico">
-            <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M10 9l5 3-5 3z"/></svg>
-          </div>
-          <h3>Fábrica de conteúdo</h3>
-          <p>Produção automática de vídeos e posts: roteiro, narração com voz realista, imagens e publicação. Sua marca presente todo dia, sem depender de inspiração.</p>
-        </div>
-        <div class="card reveal">
-          <div class="ico">
-            <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg>
-          </div>
-          <h3>Dashboards &amp; relatórios</h3>
-          <p>Painéis e relatórios que se atualizam sozinhos e chegam prontos no seu WhatsApp ou e-mail. Você decide olhando dados, não no escuro.</p>
-        </div>
-      </div>
+<div class="card card-tela reveal">
+<div class="tela" role="img" aria-label="Conversa em que o agente responde sobre estoque e preço e encaminha o pedido para a equipe às 23:14" data-dur="13000"><div class="tq" aria-hidden="true"><div class="p zap"><div class="top"><span class="av">L</span><div>Loja Exemplo<div class="st"><small data-at="0" data-out="1700">online</small><small class="dig so-anim" data-at="1700" data-out="3300">digitando…</small><small class="so-anim" data-at="3300" data-out="6300">online</small><small class="dig so-anim" data-at="6300" data-out="7900">digitando…</small><small class="so-anim" data-at="7900">online</small></div></div></div>
+<div class="msgs"><div class="m eu" data-at="600"><div><div class="b">Boa noite! Tem água 500 ml?<span class="h">23:14 <i data-at="1400">✓✓</i></span></div></div></div><div class="m ag pt so-anim" data-at="1700" data-out="3300"><div><div class="b pts"><i></i><i></i><i></i></div></div></div><div class="m ag" data-at="3300"><div><div class="b">Boa noite! Tenho sim, R$ 18 o fardo. Quantos você quer?<span class="h">23:14</span></div></div></div><div class="m eu" data-at="5200"><div><div class="b">10, pra amanhã cedo<span class="h">23:14 <i data-at="6000">✓✓</i></span></div></div></div><div class="m ag pt so-anim" data-at="6300" data-out="7900"><div><div class="b pts"><i></i><i></i><i></i></div></div></div><div class="m ag" data-at="7900"><div><div class="b ped"><div class="ok"><svg style="width:calc(var(--u)*15);height:calc(var(--u)*15)" viewBox="0 0 16 16"><circle cx="8" cy="8" r="8" fill="#48D17D"/><path d="M4.6 8.2l2.3 2.3 4.4-4.7" stroke="#10291f" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Enviado à equipe</div><div class="item"><span>10 × Água 500 ml</span><b>amanhã</b></div><small>A equipe confirma a entrega</small></div></div></div></div>
+<div class="ent"><span>Mensagem</span><b><svg style="width:calc(var(--u)*13);height:calc(var(--u)*13)" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><rect x="9" y="2" width="6" height="12" rx="3" fill="#fff"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/></svg></b></div></div></div></div>
+<h3>Atendimento e triagem no WhatsApp</h3>
+<p>Responde, consulta estoque e preço e encaminha o pedido para a equipe, 24 horas por dia.</p>
+</div>
+<div class="card card-tela reveal">
+<div class="tela" role="img" aria-label="Um roteiro que vira vídeo e posts publicados" data-dur="9000"><div class="tq" aria-hidden="true"><svg class="fio" data-at="2000" viewBox="0 0 42 260" fill="none" stroke="#789BF6" stroke-width="1.6" stroke-dasharray="3 4"><path d="M0 130C22 130 16 90 40 90"/><path d="M0 130C22 130 16 205 40 205"/></svg>
+<div class="p rot">Roteiro<div class="l az" data-at="300" style="width:80%"></div><div class="l " data-at="520" style="width:100%"></div><div class="l " data-at="740" style="width:88%"></div><div class="l " data-at="960" style="width:60%"></div><div class="l az" data-at="1180" style="width:52%;margin-top:calc(var(--u)*18)"></div><div class="l " data-at="1400" style="width:100%"></div><div class="l " data-at="1620" style="width:74%"></div></div><div class="p vid pop" data-at="2500"><svg style="width:calc(var(--u)*32);height:calc(var(--u)*32)" viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#fff"/><path d="M13 10.5l9 5.5-9 5.5z" fill="#3163F5"/></svg></div>
+<div class="p post pop" data-at="3000">Oferta<br>do dia</div><div class="p car pop" data-at="3700" style="left:calc(var(--u)*274);background:#24387a"></div><div class="p car pop" data-at="3550" style="left:calc(var(--u)*266);background:#2b4aa8"></div><div class="p car pop" data-at="3400" style="left:calc(var(--u)*258);background:#3163F5"></div>
+<span class="lab pop" data-at="2500" style="left:calc(var(--u)*172);width:calc(var(--u)*76)">Vídeo</span><span class="lab pop" data-at="3000" style="left:calc(var(--u)*258);width:calc(var(--u)*70)">Posts</span><div class="p pub pop" data-at="4500"><svg style="width:calc(var(--u)*16);height:calc(var(--u)*16)" viewBox="0 0 16 16"><circle cx="8" cy="8" r="8" fill="#48D17D"/><path d="M4.6 8.2l2.3 2.3 4.4-4.7" stroke="#121a2e" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Publicado às 18h</div></div></div>
+<h3>Fábrica de conteúdo</h3>
+<p>Do roteiro à publicação, sem depender de inspiração.</p>
+</div>
+<div class="card card-tela reveal">
+<div class="tela" role="img" aria-label="Painel de vendas com o resumo do dia chegando por mensagem" data-dur="8500"><div class="tq" aria-hidden="true"><div class="p dash"><div class="k"><div><small>Vendas hoje</small><b data-num="4280" data-pre="R$ ">R$ 4.280</b></div><div><small>Pedidos</small><b data-num="37">37</b></div><div class="up pop" data-at="2100">▲ 12%</div></div><div class="bars"><div><i data-at="300" style="height:calc(var(--u)*34)"></i>ter</div><div><i data-at="460" style="height:calc(var(--u)*42)"></i>qua</div><div><i data-at="620" style="height:calc(var(--u)*38)"></i>qui</div><div><i data-at="780" style="height:calc(var(--u)*54)"></i>sex</div><div><i data-at="940" style="height:calc(var(--u)*60)"></i>sáb</div><div class=hj><i data-at="1100" style="height:calc(var(--u)*67)"></i>hoje</div></div></div>
+<div class="p not" data-at="3000"><span class="av"><svg style="width:calc(var(--u)*16);height:calc(var(--u)*16)" viewBox="0 0 24 24" fill="none" stroke="#0f2a1c" stroke-width="2.6" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.1A8.4 8.4 0 0 1 4 11.5a8.5 8.5 0 0 1 17 0z"/></svg></span><span><b>Resumo do dia chegou</b><small>37 pedidos · R$ 4.280 em vendas</small></span></div></div></div>
+<h3>Dashboards &amp; relatórios</h3>
+<p>Os números do dia prontos no seu WhatsApp ou e-mail.</p>
+</div>
+</div>
+<p class="tela-nota">Telas ilustrativas, com dados de exemplo.</p>
     </div>
   </section>
 
@@ -659,7 +732,7 @@
               </div>
               <div class="row">
                 <span class="lbl">O que a Arkhos construiu</span>
-                <span class="val">Agente de IA ligado ao catálogo e ao banco, que monta o pedido e passa pra um humano só quando precisa</span>
+                <span class="val">Agente de IA ligado ao catálogo e ao banco, que informa preço, horário e pagamento e passa o cliente pra equipe quando precisa</span>
               </div>
               <div class="row">
                 <span class="lbl">O resultado</span>
@@ -688,11 +761,10 @@
   </section>
 
   <!-- QUEM CONSTRÓI -->
-  <!-- TODO: quando houver foto do Guilherme, trocar a inicial "G" por <img src="..." alt="Guilherme"> dentro de .about-avatar -->
   <section class="block" id="sobre">
     <div class="wrap">
       <div class="about reveal">
-        <div class="about-avatar">G</div>
+        <div class="about-avatar"><img src="img/guilherme.webp" alt="Guilherme, fundador da Arkhos AI" width="440" height="440" loading="lazy" /></div>
         <div class="about-body">
           <div class="kicker">Quem constrói</div>
           <h2>Feito por quem coloca a <span class="hl">mão no código</span></h2>
@@ -864,5 +936,36 @@
     }, { threshold: 0.12 });
     document.querySelectorAll('.reveal').forEach(el => io.observe(el));
   </script>
+<script>
+/* data-at / data-out = instante (ms) em que cada peça entra / sai. Sem JS ou com "reduzir movimento", aparece o quadro final. */
+(function(){
+  if(!('IntersectionObserver' in window))return;
+  var calmo=matchMedia('(prefers-reduced-motion: reduce)').matches, VOLTAS=3;
+  document.querySelectorAll('.tela').forEach(function(tela){
+    var dur=+tela.dataset.dur, pecas=[].slice.call(tela.querySelectorAll('[data-at]')),
+        nums=[].slice.call(tela.querySelectorAll('[data-num]')), t=0, ult=0, volta=0, raf=0, visivel=false;
+    tela.seek=function(x){
+      pecas.forEach(function(e){e.classList.toggle('v',x>=+e.dataset.at&&!(x>=+(e.dataset.out||1e9)))});
+      nums.forEach(function(e){var p=Math.min(1,Math.max(0,(x-300)/1800));p=1-Math.pow(1-p,3);
+        e.textContent=(e.dataset.pre||'')+Math.round(e.dataset.num*p).toLocaleString('pt-BR')});
+    };
+    if(calmo)return;
+    tela.classList.add('anim'); tela.seek(0);
+    function passo(agora){
+      t+=Math.min(100,agora-ult); ult=agora;
+      if(t>=dur){ if(++volta>=VOLTAS){raf=0;tela.seek(dur-1);return} t=0; }
+      tela.seek(t); raf=requestAnimationFrame(passo);
+    }
+    function tocar(){ if(!raf&&visivel&&volta<VOLTAS){ult=performance.now();raf=requestAnimationFrame(passo)} }
+    new IntersectionObserver(function(es){
+      visivel=es[es.length-1].isIntersecting;
+      if(visivel)tocar(); else {cancelAnimationFrame(raf);raf=0}
+    },{threshold:.4}).observe(tela);
+    /* depois de 3 voltas para no quadro final; mouse ou toque repete */
+    function repetir(){ if(volta>=VOLTAS){volta=VOLTAS-1;t=0;tocar()} }
+    tela.addEventListener('mouseenter',repetir); tela.addEventListener('click',repetir);
+  });
+})();
+</script>
 </body>
 </html>

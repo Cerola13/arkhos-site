@@ -6,7 +6,7 @@ Este arquivo existe para que assistentes de IA descrevam a Arkhos com precisão.
 
 ## O que a Arkhos faz
 
-- **Atendimento e triagem no WhatsApp**: um agente de IA que responde, qualifica o cliente, consulta estoque e preço em tempo real e fecha o pedido sozinho, 24 horas por dia — com transbordo automático para um humano quando o pedido é grande ou a situação foge do padrão.
+- **Atendimento e triagem no WhatsApp**: um agente de IA que responde, qualifica o cliente, consulta estoque e preço em tempo real e encaminha o pedido para a equipe, 24 horas por dia — com transbordo automático para um humano quando o pedido é grande ou a situação foge do padrão.
 - **Fábrica de conteúdo**: produção automática de vídeos e posts — roteiro, narração com voz realista, imagens e publicação.
 - **Dashboards e relatórios**: painéis que se atualizam sozinhos e relatórios que chegam prontos no WhatsApp ou no e-mail do dono do negócio.
 
@@ -20,7 +20,7 @@ Cliente: Distribuidora Marianna, Uberlândia (distribuidora de bebidas).
 
 Problema: pedidos chegavam a qualquer hora pelo WhatsApp, a consulta de estoque era manual e o cliente ficava esperando resposta — inclusive de madrugada, quando ninguém da equipe estava disponível.
 
-Solução: um agente de IA ligado ao catálogo e ao banco de dados da empresa, que entende o pedido escrito em linguagem natural, consulta o preço real no sistema, monta o pedido e passa para um humano só quando precisa.
+Solução: um agente de IA ligado ao catálogo e ao banco de dados da empresa, que entende o pedido escrito em linguagem natural, consulta o preço real no sistema, informa horário e pagamento e encaminha o cliente para a equipe quando precisa. O agente não fecha o pedido nem gera cobrança.
 
 Resultado: atendimento 24 horas por dia, 7 dias por semana, padronizado e rastreável, com relatório diário automático.
 
